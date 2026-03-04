@@ -1,0 +1,18 @@
+Extend Circuit-Zone to support seller onboarding and product management.
+
+Backend:
+- Seller registration & approval system
+- Seller schema linked to User
+- Product schema with:
+  - name, brand, category, price
+  - stock quantity
+  - seller reference
+- CRUD APIs for seller products
+- Authorization: only sellers can manage their products
+
+Frontend:
+- Seller dashboard
+- Add / Edit / Delete product pages
+- Product listing page (public)
+
+Ensure products are fetched from MongoDB Atlas and displayed correctly.

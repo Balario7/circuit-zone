@@ -1,0 +1,16 @@
+Implement cart functionality and inventory reservation logic for Circuit-Zone.
+
+Backend:
+- Cart schema (user → products)
+- Add to cart API
+- Remove from cart API
+- Inventory schema
+- Temporarily reserve stock for 10–15 minutes when added to cart
+- Auto-release stock if order not placed
+
+Frontend:
+- Cart page
+- Quantity update
+- Price calculation
+
+Use simple in-memory or DB-based inventory lock logic.

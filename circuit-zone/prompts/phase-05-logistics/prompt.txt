@@ -1,0 +1,19 @@
+Add logistics and delivery tracking system to Circuit-Zone.
+
+Backend:
+- Shipment schema
+- Mock logistics partner
+- Shipment status flow:
+  READY_FOR_PICKUP
+  PICKED_UP
+  IN_TRANSIT
+  OUT_FOR_DELIVERY
+  DELIVERED
+- APIs to update shipment status (simulated cron or admin action)
+
+Frontend:
+- Order tracking page
+- Live shipment status display
+
+No real courier APIs – fully simulated logic.
+

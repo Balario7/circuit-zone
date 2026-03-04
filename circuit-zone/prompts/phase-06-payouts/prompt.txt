@@ -1,0 +1,16 @@
+Implement seller payout and commission logic for Circuit-Zone.
+
+Backend:
+- Commission percentage configurable by Admin
+- Payout schema
+- Hold seller payment until:
+  - Order delivered
+  - Return window expired
+- Deduct:
+  - Platform commission
+  - Mock payment gateway fee
+- Update seller wallet balance
+
+Frontend:
+- Seller earnings dashboard
+- Payout history page

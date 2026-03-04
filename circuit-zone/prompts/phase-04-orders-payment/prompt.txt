@@ -1,0 +1,24 @@
+Implement order placement and mock payment gateway for Circuit-Zone.
+
+Backend:
+- Order & OrderItem schemas
+- Order status flow:
+  PENDING_PAYMENT → CONFIRMED → CANCELLED
+- Mock payment gateway that randomly returns:
+  - SUCCESS
+  - FAILED
+  - PENDING
+
+On payment SUCCESS:
+- Confirm order
+- Permanently reduce inventory
+- Generate invoice data
+
+On payment FAILED:
+- Cancel order
+- Release inventory
+
+Frontend:
+- Checkout page
+- Payment simulation UI
+- Order confirmation page

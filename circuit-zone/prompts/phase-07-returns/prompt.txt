@@ -1,0 +1,12 @@
+Add returns and refunds system to Circuit-Zone.
+
+Backend:
+- Return request schema
+- Return eligibility check
+- Reverse logistics simulation
+- Refund via mock payment gateway
+- Inventory update after return
+
+Frontend:
+- Return request page
+- Refund status display

@@ -1,0 +1,29 @@
+Build the initial MERN stack setup for an e-commerce marketplace web app named "Circuit-Zone".
+
+Tech stack:
+- Frontend: React (Vite), React Router, Tailwind CSS
+- Backend: Node.js, Express.js
+- Database: MongoDB Atlas using Mongoose (I will provide the connection URI later)
+
+Backend requirements:
+- Create Express server with MVC folder structure
+- Environment variable support (.env)
+- MongoDB connection logic (placeholder URI)
+- JWT-based authentication
+- Password hashing using bcrypt
+
+User roles:
+- Customer
+- Seller
+- Admin
+
+Implement:
+- User registration & login APIs
+- Role-based access control middleware
+- Auth-protected routes
+- Basic frontend pages:
+  - Login
+  - Register
+  - Role-based redirect after login
+
+Ensure clean, scalable code with proper error handling.

@@ -1,0 +1,18 @@
+Build Admin dashboard and analytics for Circuit-Zone.
+
+Backend:
+- Admin-only APIs
+- Seller approval / suspension
+- Commission management
+- Platform revenue calculation
+
+Frontend:
+- Admin dashboard
+- Metrics:
+  - Total orders
+  - Total commission earned
+  - Top sellers
+  - Top products
+- Charts and tables
+
+Ensure proper role-based access.
